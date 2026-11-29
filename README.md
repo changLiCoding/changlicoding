@@ -18,5 +18,3 @@ B.Sc. in Microbiology and Immunology, University of Saskatchewan. Full-stack dip
 From 2014 to 2021 I led a four-person computer repair shop. That was a different team from the software one.
 
 [LinkedIn](https://www.linkedin.com/in/chang-li-link/)
-
-Open to intermediate full-stack roles in Vancouver or Canada-remote.
