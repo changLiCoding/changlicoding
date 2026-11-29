@@ -4,10 +4,6 @@ Full-stack developer. TypeScript and Angular. Vancouver.
 
 I build pharmacy software a pharmacist uses all day in Speer.io. For about three years I have worked on the prescription path: filling a prescription, transferring one between pharmacies, and turning a scanned paper prescription into a form the pharmacist checks. I also built minor-ailment workflows, from assessment through prescribing, documentation, and billing. Drug interaction checks go through a small service on Cloud Run, because the First Databank SDK is Java only.
 
-I lead a four-person software team. I still write code, and I review the pull requests.
-
-The pharmacy product is in private repositories.
-
 ## What I use
 
 - TypeScript, JavaScript, Angular, RxJS
