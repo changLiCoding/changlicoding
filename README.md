@@ -16,6 +16,6 @@ I build pharmacy software a pharmacist uses all day in Speer.io. For about three
 - B.Sc. in Microbiology and Immunology, University of Saskatchewan. 
 - Full-stack diploma, Lighthouse Labs, 2023.
 
-From 2014 to 2021 I led a four-person computer repair shop.
+From 2014 to 2021 I led a four-person refurbished computer shop.
 
 [LinkedIn](https://www.linkedin.com/in/chang-li-link/)
